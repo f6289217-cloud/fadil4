@@ -1,0 +1,25 @@
+.item{
+    width: 1500px;
+    height: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 50px auto;
+    gap: 50px;
+    background-color: silver;
+  
+
+}
+
+.alma{
+    width: 300px;
+    height:300px ;
+    border: 2px solid silver;
+    color: white;
+}
+
+.alma:hover{
+    width: 250px;
+    height: 350px;
+
+}
